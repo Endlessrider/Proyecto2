@@ -1,3 +1,4 @@
+<img width="1919" height="988" alt="Captura de pantalla 2026-12-15 133726" src="https://github.com/user-attachments/assets/f90fc147-3ce4-41c8-b56f-1f591d2e5eb7" />
 <img width="607" height="584" alt="B0CC13A9-CC46-421E-A500-A4AE839D132F" src="https://github.com/user-attachments/assets/d2607f61-ab6c-48e1-a881-8fefa5bc4d9b" />
 <img width="419" height="280" alt="DE80324E-32F8-4031-BFA6-E93DE06A8ABE" src="https://github.com/user-attachments/assets/b4cc904f-c1e8-47c3-8618-4c046569e649" />
 <img width="445" height="407" alt="41F8D16A-F7A6-4DC0-BE11-0C851C1B9672" src="https://github.com/user-attachments/assets/58ad7868-03ca-479e-b999-073fa5babc77" />
