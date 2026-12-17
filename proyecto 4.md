@@ -1,3 +1,4 @@
+<img width="606" height="541" alt="Captura de pantalla 2026-12-17 095159" src="https://github.com/user-attachments/assets/bc3e6bfa-46c0-4c74-8f8f-d8c6d018cf32" />
 ![Uploading Captura de pantalla 2026-12-15 135413.png…]()
 <img width="1919" height="988" alt="Captura de pantalla 2026-12-15 133726" src="https://github.com/user-attachments/assets/f90fc147-3ce4-41c8-b56f-1f591d2e5eb7" />
 <img width="607" height="584" alt="B0CC13A9-CC46-421E-A500-A4AE839D132F" src="https://github.com/user-attachments/assets/d2607f61-ab6c-48e1-a881-8fefa5bc4d9b" />
